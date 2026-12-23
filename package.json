@@ -1,7 +1,7 @@
 {
   "name": "opencode-21st",
   "version": "0.1.0",
-  "description": "21st for OpenCode: find real UI components and sections with code, and check UI against design rules",
+  "description": "21st for OpenCode. Give your agent taste: find real UI components and sections with code, and check UI against design rules",
   "type": "module",
   "license": "Apache-2.0",
   "author": "21st.dev (https://21st.dev)",

@@ -8,6 +8,8 @@
 
 <h1 align="center">21st for OpenCode</h1>
 
+<p align="center"><strong>Give your agent taste</strong></p>
+
 <p align="center">
   Your agent finds real UI components, themes and landing page sections
   with their code, and checks the UI it wrote.
